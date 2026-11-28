@@ -31001,5 +31001,41 @@
       "backend",
       "digital nomad"
     ]
+  },
+  "1138229": {
+    "id": "1138229",
+    "title": "Senior Data Engineer",
+    "company": "Lemon.io",
+    "location": "",
+    "salary": 50000,
+    "url": "https://remoteok.io/remote-jobs/1138229",
+    "source": "RemoteOK",
+    "posted": "2026-11-28T15:59:46.452056",
+    "tags": [
+      "engineer",
+      "dev",
+      "full time",
+      "python",
+      "git",
+      "architecture",
+      "sql",
+      "mongo",
+      "remote",
+      "remote work",
+      "apache"
+    ]
+  },
+  "1138227": {
+    "id": "1138227",
+    "title": "Account Manager II",
+    "company": "HighLevel",
+    "location": "US Only",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1138227",
+    "source": "RemoteOK",
+    "posted": "2026-11-28T15:59:46.452264",
+    "tags": [
+      "programming"
+    ]
   }
 }
