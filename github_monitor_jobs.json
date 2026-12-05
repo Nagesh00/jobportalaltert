@@ -32060,5 +32060,140 @@
     "tags": [
       "customer support"
     ]
+  },
+  "1138536": {
+    "id": "1138536",
+    "title": "Sr. Manager, Strategic Program and Project Management",
+    "company": "Coalfire",
+    "location": "US Only",
+    "salary": 104000,
+    "url": "https://remoteok.io/remote-jobs/1138536",
+    "source": "RemoteOK",
+    "posted": "2026-12-05T01:59:13.817872",
+    "tags": [
+      "devops"
+    ]
+  },
+  "1138534": {
+    "id": "1138534",
+    "title": "Master Class - Business Consultant - Life Sciences Consulting",
+    "company": "Veeva Systems",
+    "location": "US Only",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1138534",
+    "source": "RemoteOK",
+    "posted": "2026-12-05T01:59:13.817998",
+    "tags": [
+      "other"
+    ]
+  },
+  "1138533": {
+    "id": "1138533",
+    "title": "Senior Backend Engineer, Core Engagement",
+    "company": "Raya",
+    "location": "US Only",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1138533",
+    "source": "RemoteOK",
+    "posted": "2026-12-05T01:59:13.818014",
+    "tags": [
+      "programming"
+    ]
+  },
+  "1138532": {
+    "id": "1138532",
+    "title": "Infrastructure Engineer",
+    "company": "Maximum Technologies, Inc.",
+    "location": "Toronto",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1138532",
+    "source": "RemoteOK",
+    "posted": "2026-12-05T01:59:13.818066",
+    "tags": [
+      "redis",
+      "grafana",
+      "sys admin",
+      "infosec",
+      "python",
+      "customer support",
+      "dev",
+      "testing",
+      "marketing",
+      "exec",
+      "devops",
+      "finance",
+      "cloud",
+      "postgres",
+      "typescript",
+      "ops",
+      "golang",
+      "medical",
+      "engineer",
+      "linux",
+      "digital nomad"
+    ]
+  },
+  "1138530": {
+    "id": "1138530",
+    "title": "Technical Consultant Business Central Mid Market",
+    "company": "Ramp",
+    "location": "",
+    "salary": 151000,
+    "url": "https://remoteok.io/remote-jobs/1138530",
+    "source": "RemoteOK",
+    "posted": "2026-12-05T01:59:13.818122",
+    "tags": [
+      "consulting",
+      "design",
+      "saas",
+      "embedded",
+      "sys admin",
+      "technical",
+      "customer support",
+      "testing",
+      "travel",
+      "accounting",
+      "finance",
+      "microsoft",
+      "exec",
+      "ops",
+      "legal",
+      "medical",
+      "recruiter",
+      "engineer",
+      "full time",
+      "digital nomad"
+    ]
+  },
+  "1138529": {
+    "id": "1138529",
+    "title": "Technical Consultant S 4HANA Enterprise",
+    "company": "Ramp",
+    "location": "",
+    "salary": 217000,
+    "url": "https://remoteok.io/remote-jobs/1138529",
+    "source": "RemoteOK",
+    "posted": "2026-12-05T01:59:13.818195",
+    "tags": [
+      "consulting",
+      "design",
+      "saas",
+      "embedded",
+      "sys admin",
+      "technical",
+      "customer support",
+      "testing",
+      "dev",
+      "travel",
+      "accounting",
+      "finance",
+      "exec",
+      "legal",
+      "medical",
+      "recruiter",
+      "engineer",
+      "full time",
+      "digital nomad"
+    ]
   }
 }
