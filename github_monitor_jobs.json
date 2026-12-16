@@ -33928,5 +33928,68 @@
     "tags": [
       "product"
     ]
+  },
+  "reed_57625727": {
+    "id": "reed_57625727",
+    "title": "Test & QA Lead",
+    "company": "BPM Tech",
+    "location": "London",
+    "salary": "£60,000.0 - £65,000.0",
+    "url": "https://www.reed.co.uk/jobs/test-qa-lead/57625727",
+    "source": "Reed.co.uk",
+    "posted": "2026-12-16T18:43:40.012477",
+    "description": "Test &amp; QA Lead Salary: 60,000 – 65,000 Location: London, Canary Wharf (Hybrid – 1 day per week in the office) Type: Permanent Are you an experienced Test Lead, QA Lead or Test Manager looking for ..."
+  },
+  "1139010": {
+    "id": "1139010",
+    "title": "Lead Customer Value Consultant - Germany",
+    "company": "Tricentis",
+    "location": "Europe",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1139010",
+    "source": "RemoteOK",
+    "posted": "2026-12-16T18:43:40.267025",
+    "tags": [
+      "customer support"
+    ]
+  },
+  "1139004": {
+    "id": "1139004",
+    "title": "System Technologist",
+    "company": "Motorola Solutions",
+    "location": "US Only",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1139004",
+    "source": "RemoteOK",
+    "posted": "2026-12-16T18:43:40.267250",
+    "tags": [
+      "programming"
+    ]
+  },
+  "1138994": {
+    "id": "1138994",
+    "title": "Talent Acquisition Consultant",
+    "company": "BrowserStack",
+    "location": "Asia",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1138994",
+    "source": "RemoteOK",
+    "posted": "2026-12-16T18:43:40.267373",
+    "tags": [
+      "programming"
+    ]
+  },
+  "1138992": {
+    "id": "1138992",
+    "title": "Senior Applied Research Scientist â Computational Geometry and Meshing",
+    "company": "NVIDIA",
+    "location": "US Only",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1138992",
+    "source": "RemoteOK",
+    "posted": "2026-12-16T18:43:40.267433",
+    "tags": [
+      "programming"
+    ]
   }
 }
