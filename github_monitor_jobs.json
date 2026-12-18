@@ -34043,5 +34043,31 @@
     "tags": [
       "sales"
     ]
+  },
+  "1139083": {
+    "id": "1139083",
+    "title": "Service Operations Lead",
+    "company": "Valsoft Corporation",
+    "location": "Canada Only",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1139083",
+    "source": "RemoteOK",
+    "posted": "2026-12-18T08:38:51.221022",
+    "tags": [
+      "programming"
+    ]
+  },
+  "1139074": {
+    "id": "1139074",
+    "title": "Senior Deal Desk Manager",
+    "company": "ClickHouse",
+    "location": "US Only",
+    "salary": 150000,
+    "url": "https://remoteok.io/remote-jobs/1139074",
+    "source": "RemoteOK",
+    "posted": "2026-12-18T08:38:51.221157",
+    "tags": [
+      "programming"
+    ]
   }
 }
