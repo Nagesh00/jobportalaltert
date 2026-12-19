@@ -34177,5 +34177,51 @@
     "tags": [
       "product"
     ]
+  },
+  "1139217": {
+    "id": "1139217",
+    "title": "Senior Engineering Manager",
+    "company": "Nectar",
+    "location": "Palo Alto",
+    "salary": 250000,
+    "url": "https://remoteok.io/remote-jobs/1139217",
+    "source": "RemoteOK",
+    "posted": "2026-12-19T10:14:51.173362",
+    "tags": [
+      "exec",
+      "design",
+      "saas",
+      "react",
+      "sys admin",
+      "technical",
+      "customer support",
+      "dev",
+      "marketing",
+      "web dev",
+      "cloud",
+      "typescript",
+      "mobile",
+      "senior",
+      "ops",
+      "stats",
+      "sales",
+      "medical",
+      "recruiter",
+      "engineer",
+      "digital nomad"
+    ]
+  },
+  "1139157": {
+    "id": "1139157",
+    "title": "Senior Manager, AI-Enabled Operations",
+    "company": "Tilt",
+    "location": "US Only",
+    "salary": 160000,
+    "url": "https://remoteok.io/remote-jobs/1139157",
+    "source": "RemoteOK",
+    "posted": "2026-12-19T10:14:51.173614",
+    "tags": [
+      "programming"
+    ]
   }
 }
