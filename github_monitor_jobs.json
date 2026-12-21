@@ -34406,5 +34406,44 @@
       "medical",
       "digital nomad"
     ]
+  },
+  "1139297": {
+    "id": "1139297",
+    "title": "Engineering Manager - Performance & Reliability",
+    "company": "Feedzai",
+    "location": "UK Only",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1139297",
+    "source": "RemoteOK",
+    "posted": "2026-12-21T01:28:59.844422",
+    "tags": [
+      "programming"
+    ]
+  },
+  "1139296": {
+    "id": "1139296",
+    "title": "Deal Desk Senior Manager",
+    "company": "Airtable",
+    "location": "US Only",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1139296",
+    "source": "RemoteOK",
+    "posted": "2026-12-21T01:28:59.844500",
+    "tags": [
+      "programming"
+    ]
+  },
+  "1139295": {
+    "id": "1139295",
+    "title": "Senior Engineering Manager, GitLab Delivery",
+    "company": "GitLab",
+    "location": "North America",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1139295",
+    "source": "RemoteOK",
+    "posted": "2026-12-21T01:28:59.844598",
+    "tags": [
+      "programming"
+    ]
   }
 }
