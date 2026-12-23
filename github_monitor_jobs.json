@@ -34825,5 +34825,55 @@
     "tags": [
       "devops"
     ]
+  },
+  "reed_57710430": {
+    "id": "reed_57710430",
+    "title": "QA Engineer",
+    "company": "Connells Group HQ",
+    "location": "Milton Keynes",
+    "salary": "£450.0 - £550.0",
+    "url": "https://www.reed.co.uk/jobs/qa-engineer/57710430",
+    "source": "Reed.co.uk",
+    "posted": "2026-12-23T21:07:10.096199",
+    "description": "Job Description Connells Group is seeking an experienced QA Engineer to support Prometheus, a strategic transformation programme focused on modernising the Group's Estate Agency technology landscape, ..."
+  },
+  "1139430": {
+    "id": "1139430",
+    "title": "Monitoring Engineer",
+    "company": "Unisys",
+    "location": "US Only",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1139430",
+    "source": "RemoteOK",
+    "posted": "2026-12-23T21:07:10.389792",
+    "tags": [
+      "devops"
+    ]
+  },
+  "1139424": {
+    "id": "1139424",
+    "title": "Senior Data Scientist, Go-To-Market Strategy & Transformation",
+    "company": "Red Hat",
+    "location": "US Only",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1139424",
+    "source": "RemoteOK",
+    "posted": "2026-12-23T21:07:10.389976",
+    "tags": [
+      "programming"
+    ]
+  },
+  "1139415": {
+    "id": "1139415",
+    "title": "Senior Project Manager",
+    "company": "Think Ahead",
+    "location": "US Only",
+    "salary": 130000,
+    "url": "https://remoteok.io/remote-jobs/1139415",
+    "source": "RemoteOK",
+    "posted": "2026-12-23T21:07:10.390748",
+    "tags": [
+      "exec"
+    ]
   }
 }
