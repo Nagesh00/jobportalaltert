@@ -35122,5 +35122,31 @@
     "tags": [
       "marketing"
     ]
+  },
+  "1139489": {
+    "id": "1139489",
+    "title": "Senior Security Engineer",
+    "company": "Think Ahead",
+    "location": "US Only",
+    "salary": 135000,
+    "url": "https://remoteok.io/remote-jobs/1139489",
+    "source": "RemoteOK",
+    "posted": "2026-12-25T01:34:34.184972",
+    "tags": [
+      "devops"
+    ]
+  },
+  "1139484": {
+    "id": "1139484",
+    "title": "Senior Linux Security Engineer",
+    "company": "eBay",
+    "location": "US Only",
+    "salary": 0,
+    "url": "https://remoteok.io/remote-jobs/1139484",
+    "source": "RemoteOK",
+    "posted": "2026-12-25T01:34:34.185174",
+    "tags": [
+      "devops"
+    ]
   }
 }
